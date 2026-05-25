@@ -2,7 +2,7 @@
 
 Interactive clinical trial analytics dashboard built with Python, Streamlit, Plotly, and PostgreSQL.
 
-[Open the local Streamlit app](http://localhost:8501)
+[Open the Streamlit app](https://clinical-research-analytics-dashboard-ke5cgqnqnrmpqqnizuezca.streamlit.app/)
 
 ## What It Includes
 
